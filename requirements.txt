@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+jinja2
+opencv-python
+mediapipe
+pytest
