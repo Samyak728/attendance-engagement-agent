@@ -8,7 +8,7 @@ An offline, privacy-preserving classroom intelligence system. It combines **comp
 4. produce per-student session analytics and a self-contained HTML report.
 
 > **Links for mentor review**
-> - GitHub: `<add your repository URL>`
+> - GitHub: https://github.com/Samyak728/attendance-engagement-agent
 > - Demo (screen recording / hosted `report.html`): `<add your demo URL>`
 
 ## Architecture
